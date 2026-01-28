@@ -8,8 +8,8 @@ export default function Navbar() {
 
         <div className="space-x-6 text-gray-300 hidden md:block">
           <a href="#skills" className="hover:text-indigo-400">Skills</a>
-          <a href="#projects" className="hover:text-indigo-400">Projects</a>
           <a href="#experience" className="hover:text-indigo-400">Experience</a>
+          <a href="#projects" className="hover:text-indigo-400">Projects</a>
           <a href="#contact" className="hover:text-indigo-400">Contact</a>
         </div>
       </div>
